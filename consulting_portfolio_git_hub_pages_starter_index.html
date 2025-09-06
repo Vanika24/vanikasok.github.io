@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YOUR NAME – Consulting Portfolio</title>
+  <meta name="description" content="Consulting-focused portfolio for a Math & Economics double major at Lafayette College. Projects, impact, leadership, and contact." />
+  <meta property="og:title" content="YOUR NAME – Consulting Portfolio" />
+  <meta property="og:description" content="Consulting-focused portfolio for a Math & Economics double major at Lafayette College. Projects, impact, leadership, and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="theme-color" content="#6f1d1b" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧭</text></svg>">
+  <style>
+    :root{
+      --bg:#0f0f10;
+      --panel:#17181b;
+      --muted:#9aa3b2;
+      --text:#e9edf3;
+      --brand:#6f1d1b; /* Lafayette-inspired maroon */
+      --brand-2:#b08968;
+      --ring:rgba(111,29,27,0.45);
+      --accent:#2c7da0;
+      --shadow:0 10px 30px rgba(0,0,0,.3);
+      --radius:18px;
+      --radius-sm:12px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth;background:radial-gradient(1200px 800px at 70% -10%, rgba(111,29,27,.15), transparent 60%), var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{position:sticky;top:0;backdrop-filter:saturate(120%) blur(8px);background:color-mix(in srgb, var(--bg) 86%, transparent);border-bottom:1px solid rgba(255,255,255,.06);z-index:20}
+    nav{display:flex;gap:18px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:linear-gradient(135deg,var(--brand),#240000);box-shadow:var(--shadow)}
+    .brand h1{font-size:18px;margin:0}
+    .navlinks{display:flex;gap:18px;align-items:center}
+    .navlinks a{padding:8px 12px;border-radius:10px}
+    .navlinks a:hover{background:rgba(255,255,255,.06)}
+    .btn{display:inline-flex;gap:8px;align-items:center;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01));color:var(--text);box-shadow:var(--shadow)}
+    .btn:hover{transform:translateY(-1px)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:56px 0}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+    .eyebrow{color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-weight:600;font-size:12px}
+    .title{font-size:40px;line-height:1.15;margin:.2em 0 .3em}
+    .subtitle{color:#cdd4df;margin:0 0 16px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(111,29,27,.15);color:#ffd9d6;font-weight:600;font-size:12px}
+
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+    .chip{border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 10px;color:#dfe6f2;background:rgba(255,255,255,.03)}
+
+    /* Sections */
+    section{margin:42px 0}
+    h2{font-size:26px;margin:0 0 14px}
+    .grid{display:grid;grid-template-columns:repeat(3, 1fr);gap:18px}
+    .grid .card{height:100%}
+    .muted{color:var(--muted)}
+
+    /* Timeline */
+    .timeline{position:relative;margin-left:6px}
+    .timeline:before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.08)}
+    .tl-item{position:relative;padding-left:34px;margin:16px 0}
+    .tl-dot{position:absolute;left:3px;top:.5em;width:16px;height:16px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 5px rgba(111,29,27,.18)}
+
+    /* Footer */
+    footer{margin:56px 0 18px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 640px){
+      .grid{grid-template-columns:1fr}
+      .title{font-size:34px}
+    }
+
+    /* Focus and accessibility */
+    :focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">📈</div>
+          <h1>YOUR NAME</h1>
+        </div>
+        <div class="navlinks">
+          <a href="#projects">Projects</a>
+          <a href="#leadership">Leadership</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <span class="eyebrow">Lafayette College · Math & Economics</span>
+        <h2 class="title">Data-driven problem solver aiming for a consulting analyst role</h2>
+        <p class="subtitle">I synthesize quantitative analysis with structured thinking to help organizations make better decisions. My coursework and projects span econometrics, optimization, and financial modeling—with real impact from internships and student leadership.</p>
+        <div class="chips" aria-label="Highlights">
+          <span class="chip">Case-style project portfolio</span>
+          <span class="chip">Excel / Python / R / SQL</span>
+          <span class="chip">Storytelling with data</span>
+          <span class="chip">Client-ready communication</span>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:18px">
+          <a class="btn" href="resume.pdf" download>Download Résumé</a>
+          <a class="btn" href="mailto:your.email@lafayette.edu?subject=Consulting%20Portfolio">Email Me</a>
+          <a class="btn" href="#projects">View Projects</a>
+        </div>
+      </div>
+      <div class="card" aria-label="Fast facts">
+        <span class="badge">Open to: Consulting Analyst · Business Analyst · Economic/Strategy Research</span>
+        <ul>
+          <li>Graduation: <strong>Month YYYY</strong></li>
+          <li>Location: <strong>City, State</strong> · Open to relocation</li>
+          <li>GPA: <strong>X.XX/4.00</strong> (Dean’s List)</li>
+          <li>Interests: applied econometrics, pricing, growth strategy, public sector impact</li>
+        </ul>
+        <p class="muted">Tip: Replace placeholders throughout. Keep bullets outcome-focused with numbers.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects (consulting-style one-pagers)</h2>
+      <p class="muted">Each card is a mini case: situation → analysis → recommendation → impact.</p>
+      <div class="grid">
+        <!-- Project 1 -->
+        <article class="card" aria-labelledby="p1-title">
+          <h3 id="p1-title">Optimizing Bus Routes for On-Time Performance</h3>
+          <p class="muted">Operations · Python · Linear programming</p>
+          <ul>
+            <li><strong>Situation:</strong> Campus shuttle delays during peak hours.</li>
+            <li><strong>Analysis:</strong> Modeled routes with capacity & time-window constraints; tested scenarios.</li>
+            <li><strong>Recommendation:</strong> Rebalance headways; add short-turn service.</li>
+            <li><strong>Impact:</strong> Simulated on-time +18%, cost +3%. <a href="#" aria-label="case study link">Case PDF</a></li>
+          </ul>
+        </article>
+        <!-- Project 2 -->
+        <article class="card" aria-labelledby="p2-title">
+          <h3 id="p2-title">Pricing Strategy for Student-Run Coffee Shop</h3>
+          <p class="muted">Strategy · Excel · Econometrics</p>
+          <ul>
+            <li><strong>Situation:</strong> Declining margins with volatile demand.</li>
+            <li><strong>Analysis:</strong> Estimated price elasticity, promo lift; built contribution model.</li>
+            <li><strong>Recommendation:</strong> Menu simplification; value bundles; off-peak discounts.</li>
+            <li><strong>Impact:</strong> Forecast +6–9% revenue, +3pp margin. <a href="#">Deck</a></li>
+          </ul>
+        </article>
+        <!-- Project 3 -->
+        <article class="card" aria-labelledby="p3-title">
+          <h3 id="p3-title">Market Entry Scan: EdTech in K–12</h3>
+          <p class="muted">Market sizing · Primary research</p>
+          <ul>
+            <li><strong>Situation:</strong> Startup assessing US K–12 pilot states.</li>
+            <li><strong>Analysis:</strong> TAM/SAM; policy gating; competitor teardown; 10 expert calls.</li>
+            <li><strong>Recommendation:</strong> 3-state phased entry; teacher-led adoption motion.</li>
+            <li><strong>Impact:</strong> Prioritized pipeline worth $1.2M ARR. <a href="#">One-pager</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Experience & Leadership</h2>
+      <div class="card">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <h3>Consulting Club · President</h3>
+            <p class="muted">YYYY–YYYY — Led case prep for 50+ students; organized pro-bono project with local nonprofit.</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <h3>Intern · Strategy/Analytics</h3>
+            <p class="muted">Company — Built KPI dashboard; identified churn drivers (logit model) reducing churn by 2.3pp.</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <h3>Teaching Assistant · Econometrics</h3>
+            <p class="muted">Supported 30 students; authored 3 mini-cases linking regression to business decisions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills & Tools</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Consulting toolkit</h3>
+          <ul>
+            <li>Structured problem solving (issue trees, MECE)</li>
+            <li>Storylining & executive-ready slides</li>
+            <li>Stakeholder interviews, synthesis memos</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Analytics & modeling</h3>
+          <ul>
+            <li>Excel (solver, scenario analysis), SQL (joins, window fx)</li>
+            <li>Python/R (pandas, statsmodels), basic linear optimization</li>
+            <li>Data visualization and dashboarding</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Coursework</h3>
+          <ul>
+            <li>Econometrics · Game Theory · Optimization · Corporate Finance</li>
+            <li>Probability · Time Series · Industrial Organization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <h2>Writing & Insights</h2>
+      <div class="card">
+        <p class="muted">Short, practical posts (150–400 words) that show how you think. Link to PDFs or external blog if you have one.</p>
+        <ul>
+          <li><a href="#">3 ways to de-bias a market sizing</a> — heuristic checks & ranges</li>
+          <li><a href="#">A simple framework for churn diagnosis</a> — segments × drivers × interventions</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:your.email@lafayette.edu">your.email@lafayette.edu</a> · <strong>LinkedIn:</strong> <a href="#">linkedin.com/in/your-handle</a> · <strong>GitHub:</strong> <a href="#">github.com/your-handle</a></p>
+        <p class="muted">Optional: add a Calendly link for 15-min chats with recruiters or alumni.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> YOUR NAME · Built with HTML/CSS · Hosted on GitHub Pages</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
